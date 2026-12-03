@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal - UI/UX Interface</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      color: #1f2937;
+      background-color: #f3f4f6;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 16px 24px;
+    }
+    header h1 {
+      margin: 0 0 4px 0;
+      font-size: 24px;
+    }
+    header p {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      color: #dbeafe;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      background-color: rgba(255, 255, 255, 0.14);
+      font-size: 14px;
+    }
+    nav a:hover {
+      background-color: rgba(255, 255, 255, 0.28);
+    }
+    main {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    section {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #1e3a8a;
+    }
+    .status-banner {
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .info-msg {
+      background-color: #eff6ff;
+      border-left: 4px solid #2563eb;
+      color: #1e40af;
+    }
+    .success-msg {
+      background-color: #ecfdf5;
+      border-left: 4px solid #059669;
+      color: #065f46;
+    }
+    .warning-msg {
+      background-color: #fffbeb;
+      border-left: 4px solid #d97706;
+      color: #92400e;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    button {
+      padding: 9px 16px;
+      font-size: 14px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background-color: #1d4ed8;
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background-color: #1e40af;
+    }
+    .btn-secondary {
+      background-color: #ffffff;
+      color: #1f2937;
+      border-color: #cbd5e1;
+    }
+    .btn-secondary:hover {
+      background-color: #f8fafc;
+    }
+    .form-row {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      max-width: 520px;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: #4b5563;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Academic Portal</h1>
+    <p>Welcome, Akshara Arora | B.E. (CSE) | Email: aksharaarora1234@gmail.com</p>
+    <nav aria-label="Portal Navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">My Courses</a>
+      <a href="#support">Help &amp; Query Form</a>
+      <a href="#notifications">Feedback &amp; Alerts</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard">
+      <h2>Student Dashboard</h2>
+      <div class="status-banner info-msg" role="status">
+        <strong>Notice:</strong> Lab practical submissions for Introduction to Web Technologies are open this week.
+      </div>
+      <p>
+        Use the navigation bar above to jump directly to your enrolled courses, submit a query,
+        or check recent status updates.
+      </p>
+      <div class="btn-group">
+        <a href="#support"><button type="button" class="btn-primary">Submit a Query</button></a>
+        <a href="#courses"><button type="button" class="btn-secondary">View Courses</button></a>
+      </div>
+    </section>
+
+    <section id="courses">
+      <h2>Enrolled Courses</h2>
+      <ul>
+        <li><strong>26CSE0106:</strong> Introduction to Web Technologies — Practical File &amp; Lab Sessions</li>
+        <li><strong>Core Foundations:</strong> Programming, Data Structures, and Computer Fundamentals</li>
+      </ul>
+      <div class="btn-group">
+        <button type="button" class="btn-primary">Download Syllabus</button>
+        <button type="button" class="btn-secondary">Check Attendance</button>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>Student Help &amp; Request Form</h2>
+      <form action="#" method="post">
+        <div class="form-row">
+          <label for="studentName">Student Name</label>
+          <input type="text" id="studentName" name="studentName" value="Akshara Arora" required>
+        </div>
+
+        <div class="form-row">
+          <label for="studentEmail">Email Address</label>
+          <input type="email" id="studentEmail" name="studentEmail" value="aksharaarora1234@gmail.com" required>
+        </div>
+
+        <div class="form-row">
+          <label for="category">Request Category</label>
+          <select id="category" name="category">
+            <option value="lab-file">Practical File &amp; Lab Query</option>
+            <option value="timetable">Timetable &amp; Attendance</option>
+            <option value="general">General Academic Support</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your query clearly..." required></textarea>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn-primary">Send Request</button>
+          <button type="reset" class="btn-secondary">Clear Fields</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="notifications">
+      <h2>System Feedback Messages</h2>
+      <div class="status-banner success-msg" role="status">
+        <strong>Success:</strong> Your profile details and course preferences are up to date.
+      </div>
+      <div class="status-banner warning-msg" role="status">
+        <strong>Reminder:</strong> Double-check your email and details before submitting any request form.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Academic Portal | Designed with clear UI/UX structure</p>
+  </footer>
+</body>
+</html>
