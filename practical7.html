@@ -1,171 +1,91 @@
+<!--Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Validated Student Registration Form</title>
+  <title>Validated Student Registration Form - Chitkara University</title>
 </head>
 <body>
   <header>
-    <h1>Student Registration Portal (With HTML5 Validation)</h1>
-    <p>Fields marked with * are mandatory and validated by the browser before submission.</p>
+    <h1>Student Registration Form (With HTML5 Validation)</h1>
+    <p><strong>University:</strong> Chitkara University &nbsp;|&nbsp; <strong>Course:</strong> B.E. in Computer Science Engineering</p>
   </header>
 
   <main>
     <form action="#" method="post">
       <fieldset>
-        <legend>Student Details</legend>
+        <legend>Validated Student Information</legend>
 
         <p>
-          <label for="fullName">Full Name * (3 to 40 letters):</label><br>
-          <input
-            type="text"
-            id="fullName"
-            name="fullName"
-            value="Akshara Arora"
-            minlength="3"
-            maxlength="40"
-            pattern="[A-Za-z ]+"
-            title="Enter letters and spaces only (3 to 40 characters)"
-            required
-          >
+          <label for="full-name">Full Name (3–50 letters &amp; spaces):</label><br>
+          <input type="text" id="full-name" name="fullName" value="Akshara Arora" minlength="3" maxlength="50" pattern="[A-Za-z ]+" title="Only letters and spaces are allowed (3 to 50 characters)" required>
         </p>
 
         <p>
-          <label for="rollNo">Roll Number * (Alphanumeric, 6 to 12 chars):</label><br>
-          <input
-            type="text"
-            id="rollNo"
-            name="rollNo"
-            placeholder="e.g. 2610990123"
-            minlength="6"
-            maxlength="12"
-            pattern="[A-Za-z0-9]+"
-            title="Use 6 to 12 letters or digits without spaces"
-            required
-          >
+          <label for="age">Age (16–30):</label><br>
+          <input type="number" id="age" name="age" value="18" min="16" max="30" step="1" required>
         </p>
 
         <p>
-          <label for="age">Age * (16 to 30):</label><br>
-          <input
-            type="number"
-            id="age"
-            name="age"
-            value="18"
-            min="16"
-            max="30"
-            step="1"
-            required
-          >
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" value="akshara0845.becse26@chitkara.edu.in" maxlength="100" required>
         </p>
 
         <p>
-          <label for="email">Email Address *:</label><br>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            value="aksharaarora1234@gmail.com"
-            maxlength="60"
-            required
-          >
+          <label for="student-code">Student ID / Batch Code (Format: CSE-1234):</label><br>
+          <input type="text" id="student-code" name="studentCode" pattern="[A-Z]{3}-[0-9]{4}" placeholder="CSE-0845" title="Use 3 uppercase letters, a hyphen, and 4 digits (e.g., CSE-0845)" required>
         </p>
 
         <p>
-          <label for="phone">Mobile Number * (10 digits):</label><br>
-          <input
-            type="tel"
-            id="phone"
-            name="phone"
-            placeholder="9876543210"
-            pattern="[6-9][0-9]{9}"
-            maxlength="10"
-            title="Enter a valid 10-digit mobile number starting with 6-9"
-            required
-          >
+          <label for="password">Password (minimum 8 characters):</label><br>
+          <input type="password" id="password" name="password" minlength="8" maxlength="32" placeholder="At least 8 characters" required>
         </p>
 
         <p>
-          <label for="password">Password * (6 to 20 characters):</label><br>
-          <input
-            type="password"
-            id="password"
-            name="password"
-            minlength="6"
-            maxlength="20"
-            placeholder="At least 6 characters"
-            required
-          >
-        </p>
-
-        <p>
-          <label for="admissionDate">Admission Date *:</label><br>
-          <input
-            type="date"
-            id="admissionDate"
-            name="admissionDate"
-            min="2026-01-01"
-            max="2026-12-31"
-            required
-          >
-        </p>
-
-        <p>
-          <span>Gender *:</span><br>
-          <input type="radio" id="genderFemale" name="gender" value="female" checked required>
-          <label for="genderFemale">Female</label>
-
-          <input type="radio" id="genderMale" name="gender" value="male" required>
-          <label for="genderMale">Male</label>
-
-          <input type="radio" id="genderOther" name="gender" value="other" required>
-          <label for="genderOther">Other</label>
-        </p>
-      </fieldset>
-
-      <br>
-
-      <fieldset>
-        <legend>Program &amp; Confirmation</legend>
-
-        <p>
-          <label for="course">Select Course *:</label><br>
+          <label for="course">Course:</label><br>
           <select id="course" name="course" required>
-            <option value="">-- Choose a course --</option>
-            <option value="be-cse" selected>B.E. Computer Science Engineering</option>
+            <option value="">-- Choose a Course --</option>
+            <option value="be-cse" selected>B.E. in Computer Science Engineering</option>
             <option value="bca">BCA</option>
             <option value="btech-it">B.Tech Information Technology</option>
           </select>
         </p>
 
         <p>
-          <label for="remarks">Remarks (Max 200 characters):</label><br>
-          <textarea
-            id="remarks"
-            name="remarks"
-            rows="3"
-            cols="45"
-            maxlength="200"
-            placeholder="Optional notes (up to 200 characters)"
-          ></textarea>
+          <span>Core Skills (select at least one):</span><br>
+          <input type="checkbox" id="val-c" name="skills" value="c" checked>
+          <label for="val-c">C</label>
+
+          <input type="checkbox" id="val-html" name="skills" value="html" checked>
+          <label for="val-html">HTML</label>
+
+          <input type="checkbox" id="val-css" name="skills" value="css" checked>
+          <label for="val-css">CSS</label>
         </p>
 
         <p>
-          <input type="checkbox" id="terms" name="terms" value="accepted" required>
-          <label for="terms">I confirm all entered details are valid *</label>
+          <label for="bio">Short Bio (10–250 characters):</label><br>
+          <textarea id="bio" name="bio" rows="4" cols="45" minlength="10" maxlength="250" required>B.E. in Computer Science Engineering student at Chitkara University practicing C, HTML, and CSS.</textarea>
         </p>
 
         <p>
-          <button type="submit">Submit Form</button>
-          <button type="reset">Reset</button>
+          <input type="checkbox" id="confirm-info" name="confirmInfo" required>
+          <label for="confirm-info">I confirm that the submitted registration details are accurate.</label>
         </p>
       </fieldset>
+
+      <br>
+
+      <p>
+        <button type="submit">Validate &amp; Submit</button>
+        <button type="reset">Reset</button>
+      </p>
     </form>
   </main>
 
   <footer>
-    <p><small>&copy; 2026 Student Registration Portal</small></p>
+    <p><small>&copy; 2026 Chitkara University — Introduction to Web Technologies Practical</small></p>
   </footer>
 </body>
 </html>
