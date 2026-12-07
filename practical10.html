@@ -1,250 +1,102 @@
+<!--Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessible Student Portal - Web Technologies</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #111827;
-      background-color: #f9fafb;
-    }
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      background: #111827;
-      color: #ffffff;
-      padding: 10px 16px;
-      z-index: 100;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .skip-link:focus {
-      left: 12px;
-      top: 12px;
-    }
-    :focus-visible {
-      outline: 3px solid #f59e0b;
-      outline-offset: 2px;
-    }
-    header {
-      background-color: #1e3a8a;
-      color: #ffffff;
-      padding: 18px 24px;
-    }
-    header h1 {
-      margin: 0 0 6px 0;
-      font-size: 24px;
-    }
-    header p {
-      margin: 0 0 12px 0;
-      color: #e0e7ff;
-    }
-    nav ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    nav a {
-      display: inline-block;
-      color: #ffffff;
-      background-color: #1d4ed8;
-      padding: 7px 14px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    nav a:hover {
-      background-color: #172554;
-    }
-    main {
-      max-width: 920px;
-      margin: 24px auto;
-      padding: 0 16px;
-    }
-    section {
-      background-color: #ffffff;
-      border: 1px solid #d1d5db;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    h2 {
-      margin-top: 0;
-      color: #1e3a8a;
-    }
-    figure {
-      margin: 12px 0;
-    }
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border: 1px solid #d1d5db;
-      border-radius: 6px;
-    }
-    .form-group {
-      margin-bottom: 14px;
-    }
-    label {
-      display: block;
-      font-weight: bold;
-      margin-bottom: 4px;
-    }
-    .help-text {
-      font-size: 13px;
-      color: #374151;
-      margin-top: 4px;
-    }
-    input[type="text"],
-    input[type="email"],
-    select,
-    textarea {
-      width: 100%;
-      max-width: 500px;
-      padding: 8px 10px;
-      font-size: 15px;
-      border: 1px solid #4b5563;
-      border-radius: 4px;
-    }
-    button {
-      padding: 9px 16px;
-      font-size: 15px;
-      font-weight: bold;
-      border-radius: 4px;
-      border: 1px solid #1e3a8a;
-      background-color: #1e3a8a;
-      color: #ffffff;
-      cursor: pointer;
-      margin-right: 8px;
-    }
-    button.secondary {
-      background-color: #ffffff;
-      color: #111827;
-      border-color: #4b5563;
-    }
-    footer {
-      text-align: center;
-      padding: 16px;
-      color: #374151;
-      font-size: 14px;
-    }
-  </style>
+  <title>Accessible Student Portal - Chitkara University</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Skip link for keyboard and screen-reader users -->
+  <a href="#main-content">Skip to main content</a>
 
-  <header>
-    <h1>Accessible Student Portal</h1>
-    <p>Student: Akshara Arora | Age: 18 | Contact: aksharaarora1234@gmail.com</p>
-    <nav aria-label="Main Navigation">
+  <header id="top">
+    <h1>Chitkara University Student Portal</h1>
+    <p><strong>Student:</strong> Akshara Arora (Age: 18) &nbsp;|&nbsp; <strong>Program:</strong> B.E. in Computer Science Engineering</p>
+    <nav aria-label="Main Portal Navigation">
       <ul>
-        <li><a href="#campus-info">Campus &amp; Media</a></li>
-        <li><a href="#accessibility-form">Accessible Form</a></li>
-        <li><a href="#help-section">Support</a></li>
+        <li><a href="#profile-overview">Student Profile</a></li>
+        <li><a href="#learning-focus">Skills &amp; Subjects</a></li>
+        <li><a href="#accessible-form">Accessibility &amp; Query Form</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <section id="campus-info" aria-labelledby="campus-heading">
-      <h2 id="campus-heading">Campus Lab &amp; Alternative Text</h2>
-      <p>
-        This portal uses semantic landmarks (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
-        <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>),
-        clear focus outlines, and descriptive alternative text for screen readers.
-      </p>
+    <section id="profile-overview" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Student Profile</h2>
       <figure>
-        <img
-          src="lab-banner.jpg"
-          alt="Students working on laptops in a computer science laboratory with clear seating and monitor displays"
-          width="600"
-          height="320"
-        >
-        <figcaption>Computer Science Lab session with keyboard-accessible learning resources.</figcaption>
+        <img src="profile.jpg" alt="Portrait of college student Akshara Arora smiling in casual attire" width="160" height="160">
+        <figcaption>Akshara Arora — B.E. in Computer Science Engineering, Chitkara University</figcaption>
       </figure>
+      <p>
+        All images include descriptive <code>alt</code> text, landmarks use semantic HTML5 elements, and interactive elements remain reachable with the <kbd>Tab</kbd> key.
+      </p>
     </section>
 
-    <section id="accessibility-form" aria-labelledby="form-heading">
-      <h2 id="form-heading">Student Accessibility &amp; Support Form</h2>
-      <form action="#" method="post">
-        <div class="form-group">
-          <label for="stuName">Full Name</label>
-          <input
-            type="text"
-            id="stuName"
-            name="stuName"
-            value="Akshara Arora"
-            aria-describedby="name-help"
-            required
-          >
-          <div id="name-help" class="help-text">Enter your full name as listed in college records.</div>
-        </div>
+    <section id="learning-focus" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills &amp; Subjects</h2>
+      <p>
+        Practicing <strong>C</strong>, <strong>HTML</strong>, and <strong>CSS</strong> with clear headings, explicit labels, and accessible form controls.
+      </p>
+    </section>
 
-        <div class="form-group">
-          <label for="stuEmail">Email Address</label>
-          <input
-            type="email"
-            id="stuEmail"
-            name="stuEmail"
-            value="aksharaarora1234@gmail.com"
-            aria-describedby="email-help"
-            required
-          >
-          <div id="email-help" class="help-text">Updates will be sent to this email address.</div>
-        </div>
+    <section id="accessible-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessible Student Support Form</h2>
+      <form id="a11y-form" action="#" method="post">
+        <fieldset>
+          <legend>Contact &amp; Support Details</legend>
 
-        <div class="form-group">
-          <label for="assistNeed">Preferred Support / Accommodation</label>
-          <select id="assistNeed" name="assistNeed">
-            <option value="none">Standard Lab Support</option>
-            <option value="large-text">Larger Font / High-Contrast Notes</option>
-            <option value="screen-reader">Screen-Reader Friendly Material</option>
-          </select>
-        </div>
+          <p>
+            <label for="a11y-name">Full Name:</label><br>
+            <input type="text" id="a11y-name" name="fullName" value="Akshara Arora" aria-describedby="name-hint" required>
+            <small id="name-hint">Enter your full name as registered.</small>
+          </p>
 
-        <div class="form-group">
-          <label for="assistNotes">Additional Accessibility Notes</label>
-          <textarea
-            id="assistNotes"
-            name="assistNotes"
-            rows="3"
-            placeholder="Share any specific requirement..."
-          ></textarea>
-        </div>
+          <p>
+            <label for="a11y-email">Email Address:</label><br>
+            <input type="email" id="a11y-email" name="email" value="akshara0845.becse26@chitkara.edu.in" aria-describedby="email-hint" required>
+            <small id="email-hint">University email is recommended for portal replies.</small>
+          </p>
 
-        <div class="form-group">
-          <input type="checkbox" id="confirmCheck" name="confirmCheck" required>
-          <label for="confirmCheck" style="display:inline; font-weight:normal;">
-            I confirm these details are accurate
-          </label>
-        </div>
+          <p>
+            <label for="a11y-preference">Preferred Assistance Mode:</label><br>
+            <select id="a11y-preference" name="preference">
+              <option value="email-reply" selected>Email Reply</option>
+              <option value="lab-desk">Lab Desk Consultation</option>
+              <option value="screen-reader-notes">Text &amp; Screen-Reader Friendly Notes</option>
+            </select>
+          </p>
 
-        <button type="submit">Submit Request</button>
-        <button type="reset" class="secondary">Reset Form</button>
+          <p>
+            <label for="a11y-message">Message or Accessibility Request:</label><br>
+            <textarea id="a11y-message" name="message" rows="4" cols="45" required></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Accessible Request</button>
+          <button type="reset">Reset Fields</button>
+        </p>
+
+        <p id="a11y-status" role="status" aria-live="polite"></p>
       </form>
     </section>
 
-    <section id="help-section" aria-labelledby="help-heading">
-      <h2 id="help-heading">Keyboard Navigation Tips</h2>
-      <p role="status" aria-live="polite">
-        Tip: Press <strong>Tab</strong> to move forward through links, form inputs, and buttons, and
-        <strong>Shift + Tab</strong> to move backward.
-      </p>
-    </section>
+    <p><a href="#top">Back to Top</a></p>
   </main>
 
   <footer>
-    <p>&copy; 2026 Accessible Student Portal | Akshara Arora (aksharaarora1234@gmail.com)</p>
+    <p><small>&copy; 2026 Chitkara University — Introduction to Web Technologies Practical</small></p>
   </footer>
+
+  <script>
+    const a11yForm = document.getElementById("a11y-form");
+    const a11yStatus = document.getElementById("a11y-status");
+    a11yForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      a11yStatus.textContent = "Accessible request submitted by Akshara Arora (akshara0845.becse26@chitkara.edu.in).";
+    });
+  </script>
 </body>
 </html>
