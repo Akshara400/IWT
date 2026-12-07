@@ -1,231 +1,96 @@
+<!--Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Portal - UI/UX Interface</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.5;
-      color: #1f2937;
-      background-color: #f3f4f6;
-    }
-    header {
-      background-color: #1e3a8a;
-      color: #ffffff;
-      padding: 16px 24px;
-    }
-    header h1 {
-      margin: 0 0 4px 0;
-      font-size: 24px;
-    }
-    header p {
-      margin: 0 0 12px 0;
-      font-size: 14px;
-      color: #dbeafe;
-    }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      padding: 6px 12px;
-      border-radius: 4px;
-      background-color: rgba(255, 255, 255, 0.14);
-      font-size: 14px;
-    }
-    nav a:hover {
-      background-color: rgba(255, 255, 255, 0.28);
-    }
-    main {
-      max-width: 960px;
-      margin: 24px auto;
-      padding: 0 16px;
-    }
-    section {
-      background-color: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    h2 {
-      margin-top: 0;
-      font-size: 20px;
-      color: #1e3a8a;
-    }
-    .status-banner {
-      padding: 12px 14px;
-      border-radius: 6px;
-      margin-bottom: 12px;
-      font-size: 14px;
-    }
-    .info-msg {
-      background-color: #eff6ff;
-      border-left: 4px solid #2563eb;
-      color: #1e40af;
-    }
-    .success-msg {
-      background-color: #ecfdf5;
-      border-left: 4px solid #059669;
-      color: #065f46;
-    }
-    .warning-msg {
-      background-color: #fffbeb;
-      border-left: 4px solid #d97706;
-      color: #92400e;
-    }
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 12px;
-    }
-    button {
-      padding: 9px 16px;
-      font-size: 14px;
-      border-radius: 5px;
-      border: 1px solid transparent;
-      cursor: pointer;
-    }
-    .btn-primary {
-      background-color: #1d4ed8;
-      color: #ffffff;
-    }
-    .btn-primary:hover {
-      background-color: #1e40af;
-    }
-    .btn-secondary {
-      background-color: #ffffff;
-      color: #1f2937;
-      border-color: #cbd5e1;
-    }
-    .btn-secondary:hover {
-      background-color: #f8fafc;
-    }
-    .form-row {
-      margin-bottom: 14px;
-    }
-    label {
-      display: block;
-      font-weight: bold;
-      font-size: 14px;
-      margin-bottom: 5px;
-    }
-    input[type="text"],
-    input[type="email"],
-    select,
-    textarea {
-      width: 100%;
-      max-width: 520px;
-      padding: 8px 10px;
-      border: 1px solid #cbd5e1;
-      border-radius: 5px;
-      font-size: 14px;
-    }
-    footer {
-      text-align: center;
-      padding: 16px;
-      color: #4b5563;
-      font-size: 13px;
-    }
-  </style>
+  <title>Student Portal - Chitkara University</title>
 </head>
 <body>
-  <header>
-    <h1>Student Academic Portal</h1>
-    <p>Welcome, Akshara Arora | B.E. (CSE) | Email: aksharaarora1234@gmail.com</p>
+  <header id="top">
+    <h1>Chitkara University Student Portal</h1>
+    <p><strong>Student:</strong> Akshara Arora (Age: 18) &nbsp;|&nbsp; <strong>Course:</strong> B.E. in Computer Science Engineering</p>
     <nav aria-label="Portal Navigation">
-      <a href="#dashboard">Dashboard</a>
-      <a href="#courses">My Courses</a>
-      <a href="#support">Help &amp; Query Form</a>
-      <a href="#notifications">Feedback &amp; Alerts</a>
+      <a href="#dashboard">Dashboard</a> |
+      <a href="#courses">My Subjects</a> |
+      <a href="#support">Help &amp; Query Form</a> |
+      <a href="#announcements">Notices</a>
     </nav>
   </header>
 
+  <hr>
+
   <main>
     <section id="dashboard">
-      <h2>Student Dashboard</h2>
-      <div class="status-banner info-msg" role="status">
-        <strong>Notice:</strong> Lab practical submissions for Introduction to Web Technologies are open this week.
-      </div>
+      <h2>Student Overview</h2>
+      <p role="status"><strong>Status Notice:</strong> Your profile and course registration for B.E. in Computer Science Engineering are active.</p>
       <p>
-        Use the navigation bar above to jump directly to your enrolled courses, submit a query,
-        or check recent status updates.
+        <a href="#support"><button type="button">Raise a Course Query</button></a>
+        <a href="#courses"><button type="button">View Subjects</button></a>
       </p>
-      <div class="btn-group">
-        <a href="#support"><button type="button" class="btn-primary">Submit a Query</button></a>
-        <a href="#courses"><button type="button" class="btn-secondary">View Courses</button></a>
-      </div>
     </section>
 
     <section id="courses">
-      <h2>Enrolled Courses</h2>
-      <ul>
-        <li><strong>26CSE0106:</strong> Introduction to Web Technologies — Practical File &amp; Lab Sessions</li>
-        <li><strong>Core Foundations:</strong> Programming, Data Structures, and Computer Fundamentals</li>
-      </ul>
-      <div class="btn-group">
-        <button type="button" class="btn-primary">Download Syllabus</button>
-        <button type="button" class="btn-secondary">Check Attendance</button>
-      </div>
+      <h2>Active Subjects &amp; Practice Areas</h2>
+      <p>
+        <strong>Core Programming &amp; Web:</strong> C, HTML, and CSS fundamentals with structured lab exercises.
+      </p>
     </section>
 
     <section id="support">
-      <h2>Student Help &amp; Request Form</h2>
-      <form action="#" method="post">
-        <div class="form-row">
-          <label for="studentName">Student Name</label>
-          <input type="text" id="studentName" name="studentName" value="Akshara Arora" required>
-        </div>
+      <h2>Submit Student Feedback or Query</h2>
+      <form id="portal-form" action="#" method="post">
+        <p>
+          <label for="student-name">Name:</label><br>
+          <input type="text" id="student-name" name="studentName" value="Akshara Arora" required>
+        </p>
 
-        <div class="form-row">
-          <label for="studentEmail">Email Address</label>
-          <input type="email" id="studentEmail" name="studentEmail" value="aksharaarora1234@gmail.com" required>
-        </div>
+        <p>
+          <label for="student-email">Email:</label><br>
+          <input type="email" id="student-email" name="studentEmail" value="akshara0845.becse26@chitkara.edu.in" required>
+        </p>
 
-        <div class="form-row">
-          <label for="category">Request Category</label>
-          <select id="category" name="category">
-            <option value="lab-file">Practical File &amp; Lab Query</option>
-            <option value="timetable">Timetable &amp; Attendance</option>
-            <option value="general">General Academic Support</option>
+        <p>
+          <label for="topic">Topic:</label><br>
+          <select id="topic" name="topic">
+            <option value="lab-practical" selected>Lab Practical &amp; Formatting</option>
+            <option value="course-info">Course Schedule &amp; Syllabus</option>
+            <option value="general-ui">Portal Feedback</option>
           </select>
-        </div>
+        </p>
 
-        <div class="form-row">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Describe your query clearly..." required></textarea>
-        </div>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="45" placeholder="Write your feedback or question..." required></textarea>
+        </p>
 
-        <div class="btn-group">
-          <button type="submit" class="btn-primary">Send Request</button>
-          <button type="reset" class="btn-secondary">Clear Fields</button>
-        </div>
+        <p>
+          <button type="submit">Send Feedback</button>
+          <button type="reset">Clear</button>
+        </p>
+
+        <p id="form-feedback" aria-live="polite"></p>
       </form>
     </section>
 
-    <section id="notifications">
-      <h2>System Feedback Messages</h2>
-      <div class="status-banner success-msg" role="status">
-        <strong>Success:</strong> Your profile details and course preferences are up to date.
-      </div>
-      <div class="status-banner warning-msg" role="status">
-        <strong>Reminder:</strong> Double-check your email and details before submitting any request form.
-      </div>
-    </section>
+    <aside id="announcements">
+      <h2>Portal Notices</h2>
+      <p>Keep your university email checked for lab instructions and submission updates.</p>
+      <p><a href="#top">Back to Top</a></p>
+    </aside>
   </main>
 
   <footer>
-    <p>&copy; 2026 Student Academic Portal | Designed with clear UI/UX structure</p>
+    <p><small>&copy; 2026 Chitkara University — Introduction to Web Technologies Practical</small></p>
   </footer>
+
+  <script>
+    const portalForm = document.getElementById("portal-form");
+    const feedbackBox = document.getElementById("form-feedback");
+    portalForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      feedbackBox.textContent = "Thank you, Akshara Arora. Your message has been recorded for Chitkara University portal review.";
+    });
+  </script>
 </body>
 </html>
