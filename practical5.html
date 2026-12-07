@@ -1,74 +1,66 @@
+<!--Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Annual Tech &amp; Cultural Fest 2026</title>
+  <title>TechFest 2026 - Chitkara University Event</title>
 </head>
 <body>
-  <header>
-    <h1>TechnoVibe 2026 — Annual College Event</h1>
-    <p><strong>Organized by:</strong> CSE Student Committee | <strong>Coordinator:</strong> Akshara Arora</p>
-    <nav aria-label="Event Page Navigation">
+  <header id="top">
+    <h1>TechFest 2026 — Annual Tech &amp; Coding Showcase</h1>
+    <p><strong>Host:</strong> B.E. in Computer Science Engineering &nbsp;|&nbsp; <strong>Venue:</strong> Chitkara University</p>
+    <nav aria-label="Event Sections">
       <a href="#banner">Event Poster</a> |
-      <a href="#highlights">Media Highlights</a> |
-      <a href="#schedule">Schedule &amp; Venue</a>
+      <a href="#audio-highlight">Event Audio</a> |
+      <a href="#video-teaser">Event Promo Video</a> |
+      <a href="#contact">Coordinator Info</a>
     </nav>
   </header>
+
   <hr>
 
   <main>
     <section id="banner">
-      <h2>Event Poster &amp; Overview</h2>
+      <h2>Event Highlight Banner</h2>
       <figure>
-        <img
-          src="event-poster.jpg"
-          alt="TechnoVibe 2026 college fest banner showing coding hackathon, robotics showcase, and stage performances"
-          width="640"
-          height="360"
-        >
-        <figcaption>Official poster for TechnoVibe 2026 at the Main Auditorium.</figcaption>
+        <img src="event-banner.jpg" alt="Students collaborating at a college tech and coding event" width="600" height="340" loading="lazy">
+        <figcaption>Live coding rounds, project demos, and student talks at Chitkara University.</figcaption>
       </figure>
+    </section>
+
+    <section id="audio-highlight">
+      <h2>Welcome Jingle &amp; Announcements</h2>
+      <p>Listen to the official event audio clip below:</p>
+      <audio controls preload="metadata">
+        <source src="event-welcome.mp3" type="audio/mpeg">
+        <source src="event-welcome.ogg" type="audio/ogg">
+        Your browser does not support the HTML5 audio element.
+      </audio>
+    </section>
+
+    <section id="video-teaser">
+      <h2>Official Event Teaser</h2>
+      <p>Watch the highlight reel from previous technical sessions:</p>
+      <video width="640" height="360" controls preload="metadata" poster="event-banner.jpg">
+        <source src="event-promo.mp4" type="video/mp4">
+        <source src="event-promo.webm" type="video/webm">
+        Your browser does not support the HTML5 video element.
+      </video>
+    </section>
+
+    <section id="contact">
+      <h2>Event Coordinator &amp; Contact</h2>
       <p>
-        Join us for workshops, coding challenges, guest talks, and live performances across two exciting days.
+        <strong>Student Contact:</strong> Akshara Arora (18, B.E. in Computer Science Engineering, Chitkara University)<br>
+        <strong>Email:</strong> <a href="mailto:akshara0845.becse26@chitkara.edu.in">akshara0845.becse26@chitkara.edu.in</a>
       </p>
-    </section>
-
-    <section id="highlights">
-      <h2>Audio &amp; Video Highlights</h2>
-
-      <article>
-        <h3>Event Theme Audio Teaser</h3>
-        <p>Listen to the official event jingle and welcome announcement:</p>
-        <audio controls preload="metadata">
-          <source src="event-jingle.mp3" type="audio/mpeg">
-          <source src="event-jingle.ogg" type="audio/ogg">
-          Your browser does not support the HTML5 audio element.
-        </audio>
-      </article>
-
-      <article>
-        <h3>Campus Event Promo Video</h3>
-        <p>Watch highlights from previous editions and this year's venue walkthrough:</p>
-        <video controls width="640" height="360" poster="event-poster.jpg" preload="metadata">
-          <source src="event-promo.mp4" type="video/mp4">
-          <source src="event-promo.webm" type="video/webm">
-          Your browser does not support the HTML5 video element.
-        </video>
-      </article>
-    </section>
-
-    <section id="schedule">
-      <h2>Key Highlights</h2>
-      <ul>
-        <li><strong>Day 1:</strong> Opening Keynote, Web &amp; AI Hackathon, and Poster Presentations</li>
-        <li><strong>Day 2:</strong> Project Demo Expo, Panel Discussion, and Closing Award Ceremony</li>
-      </ul>
+      <p><a href="#top">Back to Top</a></p>
     </section>
   </main>
 
   <footer>
-    <p><small>&copy; 2026 TechnoVibe College Event | Contact: aksharaarora1234@gmail.com</small></p>
+    <p><small>&copy; 2026 Chitkara University — Introduction to Web Technologies Practical</small></p>
   </footer>
 </body>
 </html>
