@@ -1,0 +1,117 @@
+<!--Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.-->
+/* External CSS: typography, colors, relative/viewport units, and text styling */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 2rem;
+}
+
+header,
+section,
+footer {
+  max-width: 52rem;
+  margin: 0 auto 1.5rem auto;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-left: 0.25rem solid #1d4ed8;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #0f172a;
+  letter-spacing: 0.02em;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.35rem;
+  color: #1d4ed8;
+  text-transform: capitalize;
+}
+
+.highlight-note {
+  color: #0f766e;
+  font-style: italic;
+}
+
+#course-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.875rem;
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+footer p {
+  font-size: 0.875rem;
+  color: #475569;
+  text-align: center;
+}
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal &amp; External CSS - Chitkara University</title>
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS -->
+  <style>
+    .internal-box {
+      background-color: #eff6ff;
+      padding: 1rem;
+      margin-top: 0.75rem;
+      border: 1px solid #bfdbfe;
+    }
+
+    .internal-box p {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      color: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Styling with Inline, Internal &amp; External CSS</h1>
+    <p id="course-badge">Akshara Arora (Age: 18) | B.E. in Computer Science Engineering | Chitkara University</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>External &amp; Internal Styling Overview</h2>
+      <p>
+        <strong>Student Contact:</strong> <a href="mailto:akshara0845.becse26@chitkara.edu.in">akshara0845.becse26@chitkara.edu.in</a>
+      </p>
+      <p class="highlight-note">
+        Practicing C, HTML, and CSS while measuring sizes in px, rem, em, and %.
+      </p>
+
+      <div class="internal-box">
+        <p>This paragraph is styled via internal CSS inside the &lt;style&gt; tag.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Inline CSS Example</h2>
+      <!-- Inline CSS applied directly on the element -->
+      <p style="color: #991b1b; background-color: #fef2f2; padding: 12px; font-weight: bold; letter-spacing: 0.5px;">
+        This message uses inline CSS directly on the paragraph element for quick, specific styling.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Chitkara University — Introduction to Web Technologies Practical</p>
+  </footer>
+</body>
+</html>
