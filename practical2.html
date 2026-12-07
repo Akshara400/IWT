@@ -2,56 +2,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akshara Arora — Student Profile</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile - Akshara Arora</title>
 </head>
 <body>
+  <!-- Header and quick jump navigation -->
   <header>
     <h1>Akshara Arora</h1>
-    <p>Web Development Practical — Structured Profile &amp; Contact Form</p>
+    <p><strong>Age:</strong> 18 &nbsp;|&nbsp; <strong>Course:</strong> B.E. in Computer Science Engineering &nbsp;|&nbsp; <strong>University:</strong> Chitkara University</p>
+    <nav aria-label="Profile Sections">
+      <a href="#about">About Me</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main>
-    <section aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <p>
-        Hello! My name is Akshara Arora. This page demonstrates basic HTML structure,
-        text formatting, unordered lists, and a simple form for Practical No. 2.
-      </p>
-    </section>
+  <hr>
 
-    <section aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Current Focus Areas</h2>
-      <ul>
-        <li>HTML5 document structure and semantic tags</li>
-        <li>Organizing readable content with headings, paragraphs, and lists</li>
-        <li>Building clean, accessible web forms</li>
-      </ul>
-    </section>
+  <!-- About section demonstrating text formatting tags -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am <strong>Akshara Arora</strong>, an <em>18-year-old</em> student pursuing a <b>B.E. in Computer Science Engineering</b> at <u>Chitkara University</u>. I enjoy learning core programming and web technologies from scratch.
+    </p>
+    <p>
+      Earlier I started with <del>basic text notes</del> <ins>structured coding practice</ins>, working with fundamentals like <mark>HTML5</mark>, web protocols such as HTTP<sub>1.1</sub>, and modern markup standards<sup>HTML5</sup>.
+    </p>
+  </section>
 
-    <section aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Quick Message</h2>
-      <form action="#" method="post">
-        <p>
-          <label for="visitor-name">Your Name:</label><br />
-          <input type="text" id="visitor-name" name="visitor-name" required />
-        </p>
-        <p>
-          <label for="visitor-email">Your Email:</label><br />
-          <input type="email" id="visitor-email" name="visitor-email" required />
-        </p>
-        <p>
-          <label for="visitor-note">Message:</label><br />
-          <textarea id="visitor-note" name="visitor-note" rows="3" cols="30"></textarea>
-        </p>
-        <button type="submit">Send</button>
-      </form>
-    </section>
-  </main>
+  <!-- Skills section -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <h3>Core Languages &amp; Web Basics</h3>
+    <p>
+      <strong>C:</strong> Building logic, loops, functions, and structured problem-solving.<br>
+      <strong>HTML:</strong> Creating clean document structure, headings, links, and semantic sections.<br>
+      <strong>CSS:</strong> Styling layouts, colors, spacing, and visual presentation.
+    </p>
+    <p>
+      Example HTML element: <code>&lt;h2&gt;Akshara Arora&lt;/h2&gt;</code>
+    </p>
+  </section>
 
+  <!-- Contact and hyperlinks section -->
+  <section id="contact">
+    <h2>Links &amp; Contact</h2>
+    <p>
+      Check out <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a> for HTML and CSS references, or reach out via email at
+      <a href="mailto:akshara0845.becse26@chitkara.edu.in">akshara0845.becse26@chitkara.edu.in</a>.
+    </p>
+    <p><a href="#top">Back to Top</a></p>
+  </section>
+
+  <!-- Footer section -->
   <footer>
-    <p>&copy; 2026 Akshara Arora</p>
+    <p><small>&copy; 2026 Akshara Arora | Chitkara University — Introduction to Web Technologies Practical</small></p>
   </footer>
 </body>
 </html>
