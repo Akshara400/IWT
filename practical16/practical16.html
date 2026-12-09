@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-Classes &amp; Pseudo-Elements Showcase</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 28px;
+      background-color: #fffbeb;
+      color: #451a03;
+      line-height: 1.6;
+    }
+
+    .top-banner {
+      max-width: 920px;
+      margin: 0 auto 24px auto;
+      padding: 22px 24px;
+      background: linear-gradient(135deg, #7c2d12, #b45309);
+      color: #ffffff;
+      border-radius: 14px;
+      position: relative;
+    }
+
+    .top-banner::after {
+      content: "CSS3";
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      background-color: #fef3c7;
+      color: #7c2d12;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .top-banner h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.65rem;
+    }
+
+    .top-banner p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .cards-grid {
+      max-width: 920px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      background-color: #ffffff;
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: #d97706;
+    }
+
+    .feature-card:nth-child(2) {
+      background-color: #fef3c7;
+    }
+
+    .feature-card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: #9a3412;
+    }
+
+    .feature-card h2::before {
+      content: "✦ ";
+      color: #d97706;
+    }
+
+    .status-note::after {
+      content: " ✓";
+      font-weight: 700;
+      color: #b45309;
+    }
+
+    .demo-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 14px;
+      background-color: #b45309;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .demo-btn:hover,
+    .demo-btn:focus {
+      background-color: #7c2d12;
+      outline: 3px solid #fbbf24;
+      outline-offset: 2px;
+    }
+
+    .foot-credit {
+      max-width: 920px;
+      margin: 24px auto 0 auto;
+      text-align: center;
+      font-size: 0.88rem;
+      color: #9a3412;
+    }
+  </style>
+</head>
+<body>
+  <header class="top-banner">
+    <h1>Pseudo-Classes &amp; Pseudo-Elements</h1>
+    <p>Akshara Arora | Roll No. 2610990845 | B.E. CSE (G8), Chitkara University</p>
+  </header>
+
+  <main class="cards-grid">
+    <article class="feature-card">
+      <h2>Prefix &amp; Suffix</h2>
+      <p class="status-note">Inserted with ::before and ::after without editing HTML</p>
+      <a class="demo-btn" href="#highlight">Test :hover / :focus</a>
+    </article>
+
+    <article class="feature-card" id="highlight">
+      <h2>Nth-Child Card</h2>
+      <p>Highlighted using <code>:nth-child(2)</code> for visual distinction.</p>
+    </article>
+
+    <article class="feature-card">
+      <h2>Course Info</h2>
+      <p><strong>Subject:</strong> Web Technologies (26CSE0106)</p>
+      <p><strong>Email:</strong> akshara0845.becse26@chitkara.edu.in</p>
+    </article>
+  </main>
+
+  <footer class="foot-credit">
+    <p>&copy; 2026 Chitkara University — Introduction to Web Technologies (26CSE0106)</p>
+  </footer>
+</body>
+</html>
