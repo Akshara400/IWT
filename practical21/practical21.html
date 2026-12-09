@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 — Optimized Event Webpage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0fdf4;
+      color: #064e3b;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #065f46, #059669);
+      color: #ffffff;
+      padding: 22px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      margin: 0 0 6px 0;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .panel {
+      background-color: #ffffff;
+      border: 1px solid #a7f3d0;
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .panel h2 {
+      margin-top: 0;
+      font-size: 1.12rem;
+      color: #047857;
+    }
+
+    img,
+    video,
+    audio {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 0.88rem;
+      color: #065f46;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>TechFest 2026 — Optimized Event Portal</h1>
+      <p>Akshara Arora | Roll No. 2610990845 | B.E. CSE (G8), Chitkara University</p>
+    </header>
+
+    <main class="media-grid">
+      <section class="panel">
+        <h2>Responsive Event Poster</h2>
+        <img src="event-poster.webp" alt="TechFest 2026 Coding Arena Poster" width="600" height="340" loading="lazy">
+        <p>Uses modern image sizing, aspect ratio attributes, and <code>loading="lazy"</code>.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Lightweight Media</h2>
+        <p>Uses <code>preload="metadata"</code> for faster initial page load:</p>
+        <audio controls preload="metadata">
+          <source src="welcome-jingle.mp3" type="audio/mpeg">
+        </audio>
+        <br>
+        <video width="640" height="360" controls preload="metadata" poster="event-poster.webp">
+          <source src="promo.mp4" type="video/mp4">
+        </video>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Chitkara University — Introduction to Web Technologies (26CSE0106)</p>
+    </footer>
+  </div>
+</body>
+</html>
