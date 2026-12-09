@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated College Webpage - Chitkara University</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+
+    header,
+    main,
+    footer {
+      max-width: 920px;
+      margin: 0 auto 20px auto;
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    nav a {
+      color: #ffffff;
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .card-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .info-box {
+      flex: 1 1 260px;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .info-box h2 {
+      margin-top: 0;
+      color: #1e3a8a;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Department of Computer Science &amp; Engineering</h1>
+    <p><strong>Verified by:</strong> Akshara Arora (Roll No. 2610990845) — Chitkara University</p>
+    <nav aria-label="Primary Navigation">
+      <a href="#department">Department Info</a>
+      <a href="#admissions">Admissions</a>
+      <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener noreferrer">Official Website</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="department" class="card-row">
+      <article class="info-box">
+        <h2>Aligned Cards</h2>
+        <p>Fixed Flexbox alignment, spacing, and <code>box-sizing: border-box</code>.</p>
+      </article>
+      <article class="info-box" id="admissions">
+        <h2>Working Links</h2>
+        <p>Corrected anchor targets (<code>#department</code>, <code>#admissions</code>) and valid URLs.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Chitkara University — HTML5 &amp; CSS3 Validated</p>
+  </footer>
+</body>
+</html>
