@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Chronicle — Responsive News Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f0fdfa;
+      color: #064e3b;
+      line-height: 1.6;
+    }
+
+    .portal-header {
+      background: linear-gradient(135deg, #065f46, #0d9488);
+      color: #ffffff;
+      padding: 3vh 5vw;
+    }
+
+    .portal-header h1 {
+      margin: 0 0 0.35rem 0;
+      font-size: clamp(1.4rem, 2.8vw, 2.1rem);
+    }
+
+    .portal-header p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .nav-strip {
+      background-color: #ccfbf1;
+      border-bottom: 1px solid #99f6e4;
+      padding: 0.65rem 5vw;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav-strip a {
+      color: #065f46;
+      text-decoration: none;
+    }
+
+    .main-wrap {
+      width: 90vw;
+      max-width: 1060px;
+      margin: 1.5rem auto;
+    }
+
+    .news-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .article-card {
+      background-color: #ffffff;
+      border: 1px solid #99f6e4;
+      border-top: 4px solid #0d9488;
+      border-radius: 0.6rem;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #ccfbf1;
+      color: #065f46;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 0.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .article-card h2 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.18rem;
+      color: #0f766e;
+    }
+
+    .article-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .sidebar-box {
+      background-color: #ffffff;
+      border: 1px solid #99f6e4;
+      border-radius: 0.6rem;
+      padding: 1.25rem;
+    }
+
+    .sidebar-box h3 {
+      margin-top: 0;
+      font-size: 1.05rem;
+      color: #0f766e;
+    }
+
+    .sidebar-box ul {
+      padding-left: 1.1rem;
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .sidebar-box li {
+      margin-bottom: 0.5rem;
+    }
+
+    .portal-footer {
+      text-align: center;
+      padding: 1.25rem 5vw;
+      font-size: 0.86rem;
+      color: #065f46;
+    }
+
+    /* Tablet Breakpoint (max-width: 900px) */
+    @media (max-width: 900px) {
+      html {
+        font-size: 15px;
+      }
+
+      .main-wrap {
+        width: 94vw;
+      }
+
+      .news-layout {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+
+    /* Mobile Phone Breakpoint (max-width: 600px) */
+    @media (max-width: 600px) {
+      html {
+        font-size: 14px;
+      }
+
+      .main-wrap {
+        width: 96vw;
+        margin: 1rem auto;
+      }
+
+      .article-card,
+      .sidebar-box {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="portal-header">
+    <h1>The Campus Chronicle</h1>
+    <p>Akshara Arora | Roll No. 2610990845 | B.E. CSE (G8), Chitkara University</p>
+  </header>
+
+  <nav class="nav-strip" aria-label="News Categories">
+    <a href="#tech">Technology</a>
+    <a href="#campus">Campus Life</a>
+    <a href="#bulletins">Bulletins</a>
+  </nav>
+
+  <main class="main-wrap">
+    <div class="news-layout">
+      <section aria-label="Featured News">
+        <article id="tech" class="article-card">
+          <span class="badge">TECHNOLOGY</span>
+          <h2>CSE Department Showcases Responsive Web &amp; Cloud Projects</h2>
+          <p>First-year engineering students presented fluid layouts built with viewport units (<code>vw</code>, <code>vh</code>), relative units (<code>rem</code>), and multi-device CSS media queries.</p>
+        </article>
+
+        <article id="campus" class="article-card">
+          <span class="badge">CAMPUS</span>
+          <h2>Annual Coding Hackathon Registration Opens for Batch 2026</h2>
+          <p>Teams across all groups can register online. The portal adapts seamlessly across smartphones (600px), tablets (900px), and desktop screens.</p>
+        </article>
+      </section>
+
+      <aside id="bulletins" class="sidebar-box" aria-label="Quick Bulletins">
+        <h3>Responsive Design Specs</h3>
+        <ul>
+          <li><strong>Viewport Units:</strong> <code>90vw</code> container, <code>3vh</code> header padding</li>
+          <li><strong>Relative Units:</strong> <code>rem</code> typography &amp; spacing</li>
+          <li><strong>Breakpoints:</strong> Tablet (&le;900px), Mobile (&le;600px)</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="portal-footer">
+    <p>&copy; 2026 Chitkara University — Introduction to Web Technologies (26CSE0106)</p>
+  </footer>
+</body>
+</html>
