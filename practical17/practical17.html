@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transforms, Transitions &amp; Keyframe Animations</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 28px;
+      background-color: #fdf2f8;
+      color: #3b0724;
+      line-height: 1.55;
+    }
+
+    @keyframes floatBanner {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes pulsePill {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes spinRing {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .hero-box {
+      max-width: 940px;
+      margin: 0 auto 24px auto;
+      padding: 22px 26px;
+      background-color: #ffffff;
+      border: 2px solid #f472b6;
+      border-left: 6px solid #db2777;
+      border-radius: 12px;
+      animation: floatBanner 3s ease-in-out infinite;
+    }
+
+    .hero-box h1 {
+      margin: 0 0 6px 0;
+      color: #9d174d;
+    }
+
+    .hero-box p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .grid {
+      max-width: 940px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .motion-card {
+      background-color: #ffffff;
+      border: 1px solid #fbcfe8;
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .motion-card:hover {
+      transform: translateY(-6px) scale(1.01);
+      border-color: #db2777;
+      box-shadow: 0 10px 22px rgba(219, 39, 119, 0.14);
+    }
+
+    .motion-card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: #be185d;
+    }
+
+    .animated-badge {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 6px solid #fce7f3;
+      border-top-color: #db2777;
+      margin: 10px 0;
+      animation: spinRing 1.2s linear infinite;
+    }
+
+    .pulse-tag {
+      display: inline-block;
+      background-color: #db2777;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      animation: pulsePill 2s ease-in-out infinite;
+    }
+
+    .btn-pink {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 9px 16px;
+      background-color: #be185d;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-pink:hover,
+    .btn-pink:focus {
+      background-color: #831843;
+      transform: scale(1.05);
+    }
+
+    footer {
+      max-width: 940px;
+      margin: 26px auto 0 auto;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #831843;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-box">
+    <h1>CSS Transforms, Transitions &amp; Keyframe Animations</h1>
+    <p>Akshara Arora | Roll No. 2610990845 | B.E. CSE (G8), Chitkara University</p>
+  </header>
+
+  <main class="grid">
+    <article class="motion-card">
+      <h2>Card Transform &amp; Transition</h2>
+      <p>Hovering smoothly elevates and scales the card using <code>translateY</code> and <code>scale</code>.</p>
+      <a class="btn-pink" href="#">Interactive Button</a>
+    </article>
+
+    <article class="motion-card">
+      <h2>Keyframe Pulse Badge</h2>
+      <p>Uses <code>@keyframes pulsePill</code> for smooth continuous attention feedback.</p>
+      <span class="pulse-tag">Animation Active</span>
+    </article>
+
+    <article class="motion-card">
+      <h2>Rotating Loader Ring</h2>
+      <p>Uses <code>@keyframes spinRing</code> with <code>rotate(360deg)</code>.</p>
+      <div class="animated-badge" role="img" aria-label="Spinning loader animation"></div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Chitkara University — Introduction to Web Technologies (26CSE0106)</p>
+  </footer>
+</body>
+</html>
