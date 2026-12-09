@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete Responsive Mini Project integrating HTML5, CSS3, and Bootstrap 5 by Akshara Arora, Chitkara University.">
+  <title>Mini Project — Responsive Academic &amp; Tech Showcase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --rose-dark: #831843;
+      --rose-primary: #db2777;
+      --rose-mid: #be185d;
+      --rose-light: #fce7f3;
+      --rose-bg: #fdf2f8;
+      --rose-border: #f9a8d4;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--rose-bg);
+      color: var(--rose-dark);
+      line-height: 1.6;
+    }
+
+    .pink-navbar {
+      background-color: var(--rose-dark);
+    }
+
+    .hero-banner {
+      background: linear-gradient(135deg, #831843 0%, #be185d 55%, #db2777 100%);
+      color: #ffffff;
+      border-radius: 16px;
+    }
+
+    .project-card {
+      background-color: #ffffff;
+      border: 1px solid var(--rose-border);
+      border-radius: 14px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--rose-primary);
+      box-shadow: 0 12px 24px rgba(219, 39, 119, 0.14);
+    }
+
+    .topic-pill {
+      display: inline-block;
+      background-color: var(--rose-light);
+      color: var(--rose-dark);
+      border: 1px solid var(--rose-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin: 4px 6px 4px 0;
+    }
+
+    .btn-rose {
+      background-color: var(--rose-primary);
+      color: #ffffff;
+      border: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-rose:hover,
+    .btn-rose:focus {
+      background-color: var(--rose-dark);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      color: var(--rose-dark);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark pink-navbar sticky-top shadow-sm" aria-label="Mini Project Navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Akshara Arora | CSE Mini Project</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#miniProjectNav" aria-controls="miniProjectNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="miniProjectNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#overview">Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="#architecture">Modules</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <section id="overview" class="hero-banner p-4 p-md-5 mb-4 shadow-sm">
+      <span class="badge bg-light text-dark mb-2">26CSE0106 — Final Mini Project</span>
+      <h1 class="display-6 fw-bold mb-2">Responsive Academic &amp; Web Technologies Portal</h1>
+      <p class="mb-2">
+        <strong>Student:</strong> Akshara Arora | <strong>Roll No.:</strong> 2610990845 | <strong>Group:</strong> G8 | <strong>B.E. CSE, Chitkara University</strong>
+      </p>
+      <p class="mb-3">
+        Designed and deployed by combining semantic HTML5, custom CSS3 variables &amp; hover transitions, Bootstrap 5 grid &amp; utilities, browser testing &amp; optimization, and GitHub Pages hosting.
+      </p>
+      <div class="mb-3">
+        <span class="topic-pill">HTML5</span>
+        <span class="topic-pill">CSS3</span>
+        <span class="topic-pill">Bootstrap 5</span>
+        <span class="topic-pill">DevTools &amp; Validation</span>
+        <span class="topic-pill">GitHub Pages</span>
+      </div>
+      <a href="#architecture" class="btn btn-light fw-semibold">View Project Pillars</a>
+    </section>
+
+    <section id="architecture" class="row g-4 mb-4">
+      <div class="col-md-4">
+        <article class="project-card p-4 h-100 shadow-sm">
+          <h2 class="h5 fw-bold" style="color: var(--rose-mid);">1. HTML5 &amp; CSS3 Craft</h2>
+          <p class="mb-0">
+            Uses semantic landmarks, SEO meta tags, CSS custom properties (<code>:root</code>), responsive layouts, and smooth hover/focus transitions.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="project-card p-4 h-100 shadow-sm">
+          <h2 class="h5 fw-bold" style="color: var(--rose-mid);">2. Bootstrap 5 Responsiveness</h2>
+          <p class="mb-0">
+            Adapts smoothly across mobile, tablet, and desktop viewports using Bootstrap containers, rows, columns, navbar, and spacing utilities.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="project-card p-4 h-100 shadow-sm">
+          <h2 class="h5 fw-bold" style="color: var(--rose-mid);">3. Testing, Optimization &amp; Live Host</h2>
+          <p class="mb-0">
+            Verified in Browser DevTools, validated for clean markup and accessibility, optimized for fast loading, and published via GitHub Pages.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="feedback" class="project-card p-4 shadow-sm">
+      <h2 class="h4 fw-bold mb-3" style="color: var(--rose-mid);">Mini Project Review &amp; Contact</h2>
+      <form class="row g-3" action="#" method="post">
+        <div class="col-md-6">
+          <label for="mpStudent" class="form-label fw-semibold">Student Name</label>
+          <input type="text" class="form-control" id="mpStudent" value="Akshara Arora" required>
+        </div>
+        <div class="col-md-6">
+          <label for="mpEmail" class="form-label fw-semibold">Email Address</label>
+          <input type="email" class="form-control" id="mpEmail" value="akshara0845.becse26@chitkara.edu.in" required>
+        </div>
+        <div class="col-12">
+          <label for="mpRemarks" class="form-label fw-semibold">Evaluation Notes</label>
+          <textarea class="form-control" id="mpRemarks" rows="3" placeholder="Write project notes or remarks..."></textarea>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-rose px-4">Submit Review</button>
+          <button type="reset" class="btn btn-outline-secondary ms-2">Clear</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container text-center py-4 mt-3 border-top small">
+    &copy; 2026 Akshara Arora (2610990845) — Chitkara University | Introduction to Web Technologies (26CSE0106)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
