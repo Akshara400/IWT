@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blossom Menu — CSS Flexbox</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #fdf2f8;
+      color: #4a0d2a;
+      line-height: 1.5;
+    }
+
+    .top-bar {
+      background: linear-gradient(135deg, #9d174d, #db2777);
+      color: #ffffff;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .top-bar h1 {
+      margin: 0;
+      font-size: 1.75rem;
+    }
+
+    .top-bar p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 20px;
+      background-color: #fce7f3;
+      border-bottom: 1px solid #f9a8d4;
+    }
+
+    .pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: #ffffff;
+      color: #9d174d;
+      border: 1px solid #f472b6;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .pill.active {
+      background-color: #db2777;
+      color: #ffffff;
+      border-color: #db2777;
+    }
+
+    .menu-section {
+      max-width: 1020px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .menu-flex {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 18px;
+    }
+
+    .dish-card {
+      flex: 1 1 280px;
+      background-color: #ffffff;
+      border: 1px solid #f9a8d4;
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 4px 12px rgba(219, 39, 119, 0.08);
+    }
+
+    .dish-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .dish-head h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: #831843;
+    }
+
+    .price {
+      font-weight: 700;
+      color: #db2777;
+      white-space: nowrap;
+    }
+
+    .dish-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #5c1838;
+    }
+
+    .dish-meta {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid #fce7f3;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #9d174d;
+    }
+
+    .foot-note {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.86rem;
+      color: #831843;
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Blossom Cafe — Food Menu</h1>
+    <p>Akshara Arora | Roll No. 2610990845 | B.E. CSE (G8), Chitkara University</p>
+  </header>
+
+  <nav class="filter-row" aria-label="Menu Filters">
+    <span class="pill active">All</span>
+    <span class="pill">Drinks</span>
+    <span class="pill">Bakery</span>
+    <span class="pill">Savory</span>
+  </nav>
+
+  <main class="menu-section">
+    <div class="menu-flex">
+      <article class="dish-card">
+        <div>
+          <div class="dish-head">
+            <h2>Rose Berry Cold Brew</h2>
+            <span class="price">&#8377;140</span>
+          </div>
+          <p class="dish-desc">Chilled espresso with a light rose aroma and berry finish.</p>
+        </div>
+        <div class="dish-meta">
+          <span>Drinks</span>
+          <span>Chilled</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <div>
+          <div class="dish-head">
+            <h2>Raspberry Croissant</h2>
+            <span class="price">&#8377;165</span>
+          </div>
+          <p class="dish-desc">Flaky butter croissant filled with tart raspberry compote.</p>
+        </div>
+        <div class="dish-meta">
+          <span>Bakery</span>
+          <span>Freshly Baked</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <div>
+          <div class="dish-head">
+            <h2>Paneer Tikka Wrap</h2>
+            <span class="price">&#8377;180</span>
+          </div>
+          <p class="dish-desc">Soft flatbread roll with spiced paneer, peppers, and herbs.</p>
+        </div>
+        <div class="dish-meta">
+          <span>Savory</span>
+          <span>Hot</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="foot-note">
+    <p>&copy; 2026 Chitkara University — Introduction to Web Technologies (26CSE0106)</p>
+  </footer>
+</body>
+</html>
